@@ -2,7 +2,7 @@
   "schema_version": 1,
   "prices": {
     "url": "https://iamthermite.github.io/fabscan/prices.json",
-    "generated_at": "2026-12-23T04:28:45Z"
+    "generated_at": "2026-12-24T04:36:48Z"
   },
   "card_db": {
     "url": "https://iamthermite.github.io/fabscan/cards.db",
